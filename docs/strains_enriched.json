@@ -6154,5 +6154,41 @@
       "just_happy": 5,
       "aphrodisiac": 4
     }
+  },
+  "sw669503": {
+    "lineage": "Grape Pie x Cookies and Cream (Cannarado Genetics / Exotic Genetix collaboration lineage) — Grape Pie itself is Cherry Pie x Grape Stomper, while Cookies and Cream is Starfighter x Girl Scout Cookies phenotype",
+    "therapeutic": "Stress relief, anxiety reduction, mild depression, appetite stimulation, creative blocks, social anxiety, mild pain and tension",
+    "negative": "Dry mouth, dry eyes, possible overconsumption-induced anxiety or paranoia in THC-sensitive users, mild dizziness, potential couch-lock if overindulged",
+    "aroma": "A lush, dessert-forward bouquet of ripe Concord grape and dark cherry jam layered over sweet vanilla cream, with a whisper of earthy spice and floral undertones that round out the inhale like a fruity cobbler fresh from the oven.",
+    "misc": "Grapes N Cream is a boutique hybrid gaining popularity in craft cannabis circles, typically testing between 20–26% THC, making Campfire Cannabis's 21.7% offering a solid mid-to-high potency example. The oversized neon-green buds with amber undertones, dense orange pistils, and golden trichome frosting reflect strong genetics and quality cultivation practices. Best enjoyed in late afternoon or evening social settings — the initial creative and euphoric headspace is ideal for conversation and creative pursuits, while the eventual body relaxation makes it unsuitable for high-focus daytime tasks.",
+    "mood_ratings": {
+      "wind_down": 7,
+      "deep_sleep": 4,
+      "anxiety_relief": 8,
+      "lift_up": 5,
+      "get_creative": 3,
+      "get_social": 4,
+      "pain_body": 5,
+      "just_happy": 7,
+      "aphrodisiac": 6
+    }
+  },
+  "sw665755": {
+    "lineage": "Maui Wowie (Maui Waui) — Landrace Hawaiian Sativa, believed to have originated in the volcanic soils of Maui, Hawaii in the 1960s-70s; some phenotypes crossed with other tropical landrace genetics over decades of cultivation. No single commercial breeder is credited as it predates modern seed banks, though it has been preserved and distributed by numerous heritage cultivators.",
+    "therapeutic": "Stress relief, depression, fatigue, mild pain, anxiety (low doses), lack of focus, mood disorders, appetite stimulation",
+    "negative": "Dry mouth, dry eyes, mild paranoia or anxiety at high doses especially in THC-sensitive users, dizziness; at 86.6% distillate potency, novice users should microdose carefully as effects are significantly amplified over flower",
+    "aroma": "An intensely tropical and sun-drenched bouquet of ripe pineapple and sweet citrus zest opens immediately, layered beneath with a crisp, resinous pine and a subtle damp-earth finish that evokes the lush volcanic landscape of Hawaii. The overall profile is bright, fresh, and unmistakably fruit-forward with a clean, light exhale.",
+    "misc": "Maui Wowie is one of the most iconic and historically significant strains in cannabis culture, rising to fame during the 1970s counterculture movement and setting the standard for sativa-dominant tropical varieties. As a high-potency distillate at 86.6% THC from Minny Grown Cannabis, this product delivers effects far beyond traditional flower (typically 15-24% THC), making it best suited for experienced consumers seeking daytime creativity, social energy, or outdoor activities. Myrcene adds a subtle relaxing undertone while Pinene promotes mental clarity and Caryophyllene offers mild anti-inflammatory support, making this a well-rounded daytime vape choice.",
+    "mood_ratings": {
+      "wind_down": 7,
+      "deep_sleep": 4,
+      "anxiety_relief": 4,
+      "lift_up": 3,
+      "get_creative": 6,
+      "get_social": 3,
+      "pain_body": 5,
+      "just_happy": 4,
+      "aphrodisiac": 3
+    }
   }
 }
