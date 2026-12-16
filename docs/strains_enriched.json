@@ -6118,5 +6118,41 @@
       "just_happy": 3,
       "aphrodisiac": 2
     }
+  },
+  "sw669551": {
+    "lineage": "Lemon Skunk x Cookies and Cream (Exotic Genetix)",
+    "therapeutic": "Stress relief, depression, fatigue, mild anxiety, creative blocks, mood elevation, mild pain management",
+    "negative": "Dry mouth, dry eyes, possible paranoia or racing thoughts at high doses due to elevated THC (27.3%), potential couch-lock and drowsiness toward end of high",
+    "aroma": "An immediately striking burst of sharp lemon zest and tangy citrus peel dominates the nose, undercut by a rich, buttery sweetness reminiscent of freshly baked pastry. Deeper notes of earthy skunk and subtle nuttiness round out the profile, giving it a complex, dessert-like finish that lingers.",
+    "misc": "Lemon Meringue was originally bred by Exotic Genetix and has gained a strong following for its dessert-forward terpene profile and well-balanced sativa-leaning effects. At 27.3% THC, this is a potent offering best suited for experienced consumers or those with higher tolerances — novices should approach with caution and start with small servings. Buds typically present dense and resinous with bright green coloring, golden pistils, and a heavy trichome coating that reflects its dessert lineage; best enjoyed during daytime or early evening creative or social activities.",
+    "mood_ratings": {
+      "wind_down": 3,
+      "deep_sleep": 2,
+      "anxiety_relief": 4,
+      "lift_up": 6,
+      "get_creative": 4,
+      "get_social": 5,
+      "pain_body": 3,
+      "just_happy": 5,
+      "aphrodisiac": 4
+    }
+  },
+  "sw670020": {
+    "lineage": "Trainwreck x Hawaiian (G13 Labs) — popularized by the 2008 film of the same name; some phenotypes cross Big Bud x Trainwreck with tropical Hawaiian sativas",
+    "therapeutic": "Stress relief, depression, fatigue, mild pain, mood elevation, creative blocks, ADHD symptom management",
+    "negative": "Dry mouth, dry eyes, mild anxiety or paranoia at high doses, headache possible with overconsumption; high 84.7% THC distillate potency warrants cautious dosing for novice users",
+    "aroma": "A burst of fresh tropical pineapple and mango leads the nose, backed by a crisp pine resin and subtle earthy cedar undertones. Limonene and Ocimene push bright citrus and floral notes forward, giving the overall profile a sweet, sun-drenched character.",
+    "misc": "Originally bred by G13 Labs, Pineapple Express earned cult status and became one of the best-selling sativa-leaning hybrids worldwide following its pop-culture debut. Typical flower THC ranges from 17–25%, making this 84.7% distillate a highly concentrated form best suited for experienced consumers using low, controlled draws. Ideal for daytime or early afternoon use — creative projects, social settings, or outdoor activities — and not recommended close to bedtime due to its energizing, cerebral effects.",
+    "mood_ratings": {
+      "wind_down": 6,
+      "deep_sleep": 3,
+      "anxiety_relief": 4,
+      "lift_up": 5,
+      "get_creative": 7,
+      "get_social": 4,
+      "pain_body": 5,
+      "just_happy": 5,
+      "aphrodisiac": 4
+    }
   }
 }
