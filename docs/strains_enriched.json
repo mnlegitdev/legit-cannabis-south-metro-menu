@@ -6946,5 +6946,41 @@
       "just_happy": 7,
       "aphrodisiac": 6
     }
+  },
+  "sw683152": {
+    "lineage": "Durban Poison x AVL (Appalachian Valley Landrace or regional hybrid cut) — exact breeder unconfirmed, though the cross appears to be a craft or regional development likely originating in the southeastern or Appalachian cannabis breeding scene",
+    "therapeutic": "Fatigue, depression, stress, mild anxiety, ADD/ADHD symptom management, low-grade headaches, mood disorders",
+    "negative": "Dry mouth, dry eyes, possible anxiety or racing thoughts at higher doses in THC-sensitive users, mild paranoia, overstimulation if consumed late in the day",
+    "aroma": "Terp Poison opens with a sharp blast of sweet lemon and lime zest layered over a gassy, fuel-driven diesel base, then softens into a bright herbal and floral finish. The nose is vibrant and complex, reminiscent of citrus rind crushed alongside a damp pine forest with a faint sweetness that lingers.",
+    "misc": "With 20.4% THC and a terpinolene-forward profile (despite the listed terpenes skewing toward myrcene and caryophyllene, the store description highlights terpinolene as dominant, suggesting a unique chemotype), this strain punches above its weight in energy and clarity. Dense, sage-green buds heavily frosted in resin make it a visually striking flower, well-suited for morning or early afternoon consumption. Ideal for creative professionals, social outings, or outdoor activities where focus and an uplifted mood are desired.",
+    "mood_ratings": {
+      "wind_down": 8,
+      "deep_sleep": 7,
+      "anxiety_relief": 6,
+      "lift_up": 3,
+      "get_creative": 2,
+      "get_social": 2,
+      "pain_body": 5,
+      "just_happy": 4,
+      "aphrodisiac": 3
+    }
+  },
+  "sw683122": {
+    "lineage": "East Coast Sour Diesel x Tangie (DNA Genetics / Reserva Privada lineage; Tangie is a remake of the classic Tangerine Dream, itself derived from California Orange x Skunk)",
+    "therapeutic": "Depression, fatigue, stress, ADD/ADHD, mild anxiety, creative blocks, mood disorders",
+    "negative": "Dry mouth, dry eyes, mild paranoia or racing thoughts at high doses, potential anxiety in THC-sensitive users due to high potency (83.7% in concentrate form)",
+    "aroma": "An intensely bright and zesty burst of tangerine and citrus peel leads the nose, undercut by a sharp, fuel-driven diesel funk inherited from East Coast Sour Diesel. As it opens up, subtle earthy and herbal undertones emerge, giving the overall profile a complex, mouth-watering sourness with a sweet orange finish.",
+    "misc": "Sour Tangie was popularized through DNA Genetics' breeding work and gained significant recognition on the West Coast cannabis scene for its exceptional terpene expression and uplifting effects. At 83.7% THC, this Stargaze vape concentrate is extremely potent and best suited for experienced consumers; novice users should approach with low, controlled puffs. Ideal for daytime use — particularly for creative projects, social gatherings, or any activity requiring sustained mental energy and focus.",
+    "mood_ratings": {
+      "wind_down": 6,
+      "deep_sleep": 3,
+      "anxiety_relief": 4,
+      "lift_up": 7,
+      "get_creative": 4,
+      "get_social": 6,
+      "pain_body": 5,
+      "just_happy": 6,
+      "aphrodisiac": 5
+    }
   }
 }
