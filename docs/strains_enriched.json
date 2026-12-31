@@ -7258,7 +7258,18 @@
     "therapeutic": "Stress relief, depression, fatigue, mood elevation, mild anxiety (low-to-moderate doses), creative blocks, ADD/ADHD symptom management",
     "negative": "Dry mouth, dry eyes, mild paranoia or anxiety at high doses due to elevated THC (26.5%), dizziness in low-tolerance users, potential overconsumption risk in pre-roll format",
     "aroma": "An immediately striking burst of fresh-squeezed mandarin orange and tangy citrus zest layered over sweet floral undertones, with a subtle earthy, fuel-driven backbone inherited from the OG lineage. As it burns, creamy citrus candy notes emerge with a light herbal finish that keeps the profile bright and approachable.",
-    "misc": "Apex Orange is a proprietary cultivar developed under the Dogwalkers brand (a subsidiary of Acreage Holdings), bred to highlight the terpene-rich Clementine side of its genetics while grounding it with the potency and structure of Animal Face. With THC consistently landing in the 24–28% range, this sativa-leaning hybrid produces dense, resinous buds with vivid orange pistils and a generous trichome coat. Best consumed during morning or early afternoon hours for a focused, euphoric lift without heavy sedation — ideal for active social settings, creative work, or outdoor activities."
+    "misc": "Apex Orange is a proprietary cultivar developed under the Dogwalkers brand (a subsidiary of Acreage Holdings), bred to highlight the terpene-rich Clementine side of its genetics while grounding it with the potency and structure of Animal Face. With THC consistently landing in the 24–28% range, this sativa-leaning hybrid produces dense, resinous buds with vivid orange pistils and a generous trichome coat. Best consumed during morning or early afternoon hours for a focused, euphoric lift without heavy sedation — ideal for active social settings, creative work, or outdoor activities.",
+    "mood_ratings": {
+      "wind_down": 4,
+      "deep_sleep": 2,
+      "anxiety_relief": 4,
+      "lift_up": 6,
+      "get_creative": 5,
+      "get_social": 5,
+      "pain_body": 4,
+      "just_happy": 5,
+      "aphrodisiac": 4
+    }
   },
   "sw685177": {
     "lineage": "Runtz S1 (Zkittlez x Gelato) self-pollinated; Runtz originally bred by Cookies Fam / Runtz crew, with Zkittlez developed by 3rd Gen Family & Terp Hogz and Gelato by Cookie Fam Genetics",
